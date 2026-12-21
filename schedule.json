@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "adminAbuse": { "day": 1, "hype": "17:25", "start": "17:30", "end": "18:00" },
+  "events": [
+    { "id": "christmas2026", "name": "Christmas Event 2026",
+      "start": "2026-12-21T18:00:00+08:00", "end": "2026-12-28T18:00:00+08:00" }
+  ],
+  "announcement": ""
+}
